@@ -1,0 +1,1 @@
+With using the software HelixCloud you are agreeing with our [Terms of service](http://cs.ricosw.de/tos).
